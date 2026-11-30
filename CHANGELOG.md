@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.0.1
+
+- Restructured the README: `pub add` installation, a quick start example, and shorter definition examples.
+- Fixed the ESRI WKT example in the README.
+- Moved the detailed validation results to `doc/validation.md`.
+- Clarified flutter_map integration and updated project and author links.
+
 ## 3.0.0
 
 - Update minimum Dart version to 3.0.0.
